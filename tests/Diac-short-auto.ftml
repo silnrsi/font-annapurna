@@ -467,6 +467,11 @@ U+0901">
       <comment>DevVowelAY DevCandrabindu</comment>
       <string>\u00A8FE\u000901 \u00A8FE\u000902 \u00A8FE\u000903 \u00A8FE\u00093E \u00A8FE\u00093F \u00A8FE\u000947 \u00A8FE\u00094C \u00A8FE\u00094D</string>
     </test>
+    <test label="U+11B0A
+U+0901">
+      <comment>DevAltDdda DevCandrabindu</comment>
+      <string>\u011B0A\u000901 \u011B0A\u000902 \u011B0A\u000903 \u011B0A\u00093E \u011B0A\u00093F \u011B0A\u000947 \u011B0A\u00094C \u011B0A\u00094D</string>
+    </test>
   </testgroup>
   <testgroup label="All diacritics on representative bases">
     <test label="U+0915

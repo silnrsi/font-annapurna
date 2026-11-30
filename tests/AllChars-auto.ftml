@@ -315,7 +315,7 @@
     </test>
     <test label="U+11B00">
       <comment>DevHeadMark</comment>
-      <string>\u011B00 \u011B01 \u011B02 \u011B03 \u011B04 \u011B05 \u011B06 \u011B07 \u011B08 \u011B09</string>
+      <string>\u011B00 \u011B01 \u011B02 \u011B03 \u011B04 \u011B05 \u011B06 \u011B07 \u011B08 \u011B09 \u011B0A</string>
     </test>
   </testgroup>
 </ftml>
