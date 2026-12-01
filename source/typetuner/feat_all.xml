@@ -302,7 +302,7 @@
 			<cmd name="encode" args="091B uni091B.alt" />
 		</value>
 	</feature>
-	<feature name="Sha variant" value="Default" tag="Sha">
+	<feature name="Sha variant" value="Sha default" tag="Sha">
 		<value name="Sha default" tag="Default">
 			<cmd name="null" args="null" />
 		</value>
