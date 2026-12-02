@@ -3,7 +3,7 @@ title: Annapurna SIL - Version History
 fontversion: 3.100
 ---
 
-### 20 October 2026 (SIL WSTech team)  Annapurna SIL version 3.100
+### 02 December 2026 (SIL WSTech team)  Annapurna SIL version 3.100
 - Added a Devanagari character from the Devanagari Extended-A block:
   - U+11B0A DEVANAGARI LETTER ALTERNATE DDDA
 - Restored the lowercase characters that were removed in version 3.000:
